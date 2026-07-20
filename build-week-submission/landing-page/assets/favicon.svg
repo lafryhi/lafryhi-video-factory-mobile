@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="LAFRYHI Video Factory">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b82ff"/>
+      <stop offset="100%" stop-color="#ffa11a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="#07101f"/>
+  <rect x="18" y="18" width="92" height="92" rx="26" fill="url(#g)"/>
+  <rect x="31" y="31" width="66" height="66" rx="20" fill="#0b1528" opacity="0.92"/>
+  <text x="64" y="76" text-anchor="middle" font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#f3f7ff">LF</text>
+</svg>
+

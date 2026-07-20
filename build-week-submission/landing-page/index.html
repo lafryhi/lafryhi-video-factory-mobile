@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAFRYHI Video Factory Mobile | OpenAI Build Week 2026</title>
+  <meta name="description" content="Turn your ideas into cinematic short videos directly on Android with storyboard editing, voice narration, optional music, and local MP4 export." />
+  <link rel="canonical" href="https://lafryhi-video-factory-build-week.vercel.app" />
+  <meta name="theme-color" content="#07101f" />
+  <meta property="og:title" content="LAFRYHI Video Factory Mobile | OpenAI Build Week 2026" />
+  <meta property="og:description" content="Turn your ideas into cinematic short videos directly on Android with storyboard editing, voice narration, optional music, and local MP4 export." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/og-preview.svg" />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="backdrop"></div>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">
+        <span class="brand-mark">LF</span>
+        <div>
+          <p class="eyebrow">Build Week Submission</p>
+          <strong>LAFRYHI Video Factory Mobile</strong>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="ghost" data-demo-video-link href="https://youtu.be/c2dhoQaE2Ls" target="_blank" rel="noopener noreferrer">Watch Demo</a>
+        <a class="ghost" href="#assets">Assets</a>
+      </div>
+    </nav>
+
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Your AI-powered video studio in your pocket</p>
+        <h1>Turn your ideas into cinematic short videos - directly on Android.</h1>
+        <p class="lede">
+          The app keeps the workflow tight: import images, arrange scenes, add narration, choose optional music,
+          preview the result, and export a shareable MP4.
+        </p>
+        <div class="cta-row">
+          <a class="primary" href="#demo">View demo flow</a>
+          <a class="secondary" id="submission-assets" href="#assets">Submission assets</a>
+        </div>
+        <div class="meta-row">
+          <span>Android</span>
+          <span>Jetpack Compose</span>
+          <span>Media3 export</span>
+          <span>Local processing</span>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="panel-card accent">
+          <p>Current scope</p>
+          <strong>Storyboard editing, audio setup, preview, and local MP4 export.</strong>
+        </div>
+        <div class="panel-card">
+          <p>Presentation focus</p>
+          <strong>Simple demo path, honest disclosure, and a polished dark cinematic look.</strong>
+        </div>
+        <figure class="panel-card image-card">
+          <img class="hero-art" src="./assets/hero-home.png" alt="Real device screenshot of the LAFRYHI Video Factory Mobile home screen" />
+          <figcaption class="hero-caption">Real device capture from the current Android build.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="problem">
+      <div class="section-heading">
+        <p class="eyebrow">The Problem</p>
+        <h2>Short-form video creation is still fragmented across too many tools.</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Disjointed workflow</h3>
+          <p>Images, narration, music, preview, and export often live in separate apps or tabs.</p>
+        </article>
+        <article class="card">
+          <h3>Demo friction</h3>
+          <p>For a build-week presentation, the process needs to be obvious, stable, and fast to explain.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="solution">
+      <div class="section-heading">
+        <p class="eyebrow">The Solution</p>
+        <h2>One mobile workflow that keeps creators inside a single app.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Storyboard first</h3>
+          <p>Add up to 30 images, reorder scenes, and toggle them on or off as needed.</p>
+        </article>
+        <article class="card">
+          <h3>Audio and output</h3>
+          <p>Attach voice narration, optional music, and choose a local export folder.</p>
+        </article>
+        <article class="card">
+          <h3>Preview before export</h3>
+          <p>Review the project state before generating the final MP4 on the device.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">Features</p>
+        <h2>Built for a focused Android demo, not feature bloat.</h2>
+      </div>
+      <div class="feature-list">
+        <div class="feature">Up to 30 images per storyboard</div>
+        <div class="feature">Reorder, enable, disable, and delete controls</div>
+        <div class="feature">Voice narration and optional background music</div>
+        <div class="feature">Aspect ratio, resolution, FPS, motion, and transition settings</div>
+        <div class="feature">Preview-first presentation flow</div>
+        <div class="feature">Local Media3 export and share/open actions</div>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="section-heading">
+        <p class="eyebrow">Demo Flow</p>
+        <h2>A judge-friendly path from launch to exported video.</h2>
+      </div>
+      <ol class="timeline">
+        <li><span>1</span> Open the app and start a new project.</li>
+        <li><span>2</span> Add sample images to the storyboard.</li>
+        <li><span>3</span> Reorder a scene and toggle one off.</li>
+        <li><span>4</span> Choose voice narration, music, and output folder.</li>
+        <li><span>5</span> Check settings and open the preview screen.</li>
+        <li><span>6</span> Export the final MP4 and show the success result.</li>
+      </ol>
+    </section>
+
+    <section class="section split" id="openai">
+      <article class="card">
+        <p class="eyebrow">OpenAI</p>
+        <h2>Transparent disclosure.</h2>
+        <p>The shipped Android app does not rely on a runtime OpenAI API integration. OpenAI tools were used during development to help shape and polish the project, but the product itself stays local.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Audience</p>
+        <h2>Who this is for</h2>
+        <p>Content creators, teachers, students, small businesses, social media managers, and independent entrepreneurs.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Roadmap</p>
+        <h2>Future work keeps the scope honest.</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Near-term</h3>
+          <p>Documentation polish, demo assets, and final submission packaging.</p>
+        </article>
+        <article class="card">
+          <h3>Future AI features</h3>
+          <p>Script generation, scene planning, captions, metadata generation, content repurposing, and intelligent editing assistance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split about" id="assets">
+      <article class="card">
+        <p class="eyebrow">About the builder</p>
+        <h2>LAFRYHI EL MOSTAFA</h2>
+        <p class="builder-role">Primary School Teacher &bull; Android Developer &bull; AI Builder</p>
+        <p>This project was assembled as a build-week submission with a focus on a polished mobile demo path and honest scope control.</p>
+      </article>
+      <article class="card promo">
+        <p class="eyebrow">Submission assets</p>
+        <p>Audit, security review, OpenAI disclosure, pitch, FAQ, screenshots, and release artifacts are all bundled in the submission pack.</p>
+        <a class="primary" href="./assets/og-preview.svg">Open promotional composite</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> LAFRYHI Video Factory Mobile</p>
+    <p>Built during OpenAI Build Week 2026.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

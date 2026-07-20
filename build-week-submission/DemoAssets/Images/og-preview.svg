@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="LAFRYHI Video Factory Mobile preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050b18"/>
+      <stop offset="55%" stop-color="#07101f"/>
+      <stop offset="100%" stop-color="#102746"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b82ff"/>
+      <stop offset="100%" stop-color="#ffa11a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="120" r="220" fill="#2b82ff" opacity="0.14"/>
+  <circle cx="160" cy="540" r="260" fill="#ffa11a" opacity="0.12"/>
+  <rect x="72" y="72" width="1056" height="486" rx="34" fill="#0b1528" opacity="0.92" stroke="#2a4360" stroke-width="2"/>
+  <rect x="110" y="122" width="120" height="120" rx="34" fill="url(#accent)"/>
+  <rect x="132" y="144" width="76" height="76" rx="22" fill="#0b1528" opacity="0.92"/>
+  <text x="170" y="193" text-anchor="middle" font-size="42" font-family="Arial, sans-serif" font-weight="700" fill="#f3f7ff">LF</text>
+  <text x="272" y="164" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#ffa11a">Build Week Submission</text>
+  <text x="272" y="230" font-size="54" font-family="Arial, sans-serif" font-weight="800" fill="#f3f7ff">LAFRYHI Video Factory Mobile</text>
+  <text x="272" y="286" font-size="24" font-family="Arial, sans-serif" fill="#b2c3dd">A cinematic Android workflow for short videos built from images, voice, and optional music.</text>
+  <rect x="272" y="338" width="280" height="64" rx="32" fill="#2b82ff"/>
+  <text x="412" y="379" text-anchor="middle" font-size="22" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">Storyboard to Export</text>
+  <text x="272" y="458" font-size="20" font-family="Arial, sans-serif" fill="#b2c3dd">Android  •  Jetpack Compose  •  Media3 export  •  Local processing</text>
+</svg>
+

@@ -1,0 +1,55 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# Local IDE and OS files
+.idea/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Local configuration and signing
+local.properties
+key.properties
+signing.properties
+*.jks
+*.keystore
+
+# Environment files
+.env
+.env.*
+
+# Logs and temp files
+*.log
+*.out
+*.err
+*.tmp
+logs/
+test_runs/
+output/
+dist/
+release/
+
+# Generated app packages and archives
+*.apk
+*.aab
+*.zip
+
+# Large generated artifacts and demo exports
+artifacts/
+build-week-submission/releases/
+build-week-submission/DemoAssets/Export/
+build-week-submission/DemoAssets/FinalVideo/
+build-week-submission/DemoAssets/Recording/
+build-week-submission/DemoAssets/source_demo.mp4
+build-week-submission/DemoAssets/**/*.mp4
+build-week-submission/DemoAssets/**/*.mov
+build-week-submission/DemoAssets/**/*.mkv
+build-week-submission/DemoAssets/**/*.webm
